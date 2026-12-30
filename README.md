@@ -14,7 +14,9 @@
 
 ---
 
-**Quick Links:** [Live Demo](https://finportal.vercel.app) · [Architecture](docs/architecture.md) · [Timeline & History](docs/timeline-and-history.md) · [Development Process Guide](docs/development-process.md) · [Tester Checklist](docs/testing-guide.md) · [Changelog](CHANGELOG.md) · [Notice](NOTICE.md)
+**Quick Links:** [Live Demo](https://finportal.vercel.app) · [Product Gallery](#product-gallery) · [Architecture](docs/architecture.md) · [Timeline & History](docs/timeline-and-history.md) · [Development Process Guide](docs/development-process.md) · [Tester Checklist](docs/testing-guide.md) · [Changelog](CHANGELOG.md) · [Notice](NOTICE.md)
+
+[![FinPortal v1.0.0 — Dual-Portal Home & Business Financial Ledger](assets/finportal-showcase.jpg)](https://finportal.vercel.app)
 
 ---
 
@@ -28,6 +30,51 @@ Simple expense trackers break down when a small business needs invoices, tax sep
 - **Business Portal (`/business`)** — Built for small-business operators and accountants. Features collision-safe sequential invoicing (`INV`), append-only receipts (`RCP`), two-step approval vouchers (`PV`, `RV`, `JV`), cash-basis Profit & Loss reporting, per-currency receivables aging, and tax-label-separated summaries for business roles (`Owner`, `Accountant`, `Staff`).
 
 > *Source code is intentionally kept private. This public repository serves as the living project showcase, technical overview, and engineering process guide.*
+
+---
+
+## Product Gallery
+
+Click any screen to view the full-resolution studio frame.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/landing-hero.jpg">
+        <img src="assets/landing-hero.jpg" alt="FinPortal v1.0.0 Landing Experience" width="100%" />
+      </a>
+      <br />
+      <strong>Landing Experience (<code>/</code>)</strong><br />
+      <sub>Laptop-first above-the-fold entry featuring <em>Bricolage Grotesque</em> display typography, <em>Figtree</em> UI copy, and the shared dual-portal foundation pillars.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/home-portal.jpg">
+        <img src="assets/home-portal.jpg" alt="FinPortal Home Portal — Obsidian and Gold" width="100%" />
+      </a>
+      <br />
+      <strong>Home Portal — Obsidian &amp; Gold (<code>/home</code>)</strong><br />
+      <sub>Household overview with warm charcoal-and-gold accents, unified KPI surfaces, <code>Ctrl+K</code> Command Palette, and dedicated Budgets, Recurring Bills, and Debts &amp; Loans modules.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="assets/business-portal.jpg">
+        <img src="assets/business-portal.jpg" alt="FinPortal Business Portal — Executive Dark" width="100%" />
+      </a>
+      <br />
+      <strong>Business Portal — Executive Dark (<code>/business</code>)</strong><br />
+      <sub>Architectural workspace for SMB owners and accountants with sequential Invoices, Receipts, 2-step approval Vouchers, P&amp;L &amp; Tax reporting, Team &amp; Invites, and Audit Log.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="assets/business-wallets.jpg">
+        <img src="assets/business-wallets.jpg" alt="FinPortal Multi-Currency Wallets" width="100%" />
+      </a>
+      <br />
+      <strong>Multi-Currency Wallets (<code>/business/wallets</code>)</strong><br />
+      <sub>Exact <code>BigInt</code> balances grouped strictly per currency (never mixing different currencies) with shared/private visibility controls and manual or API-ready sync tags.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

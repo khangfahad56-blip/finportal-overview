@@ -2,6 +2,8 @@
 
 Welcome! This plain-English guide helps visitors, reviewers, and instructors explore **[FinPortal](https://finportal.vercel.app)** safely using sample numbers.
 
+![FinPortal v1.0.0 Preview](../assets/finportal-showcase.jpg)
+
 > **Important:** Please use **fictional / sample data** only during testing (for example, `"Demo Household"` or `"Sample Store"`). Never enter real bank account credentials or sensitive personal financial records.
 
 ---
